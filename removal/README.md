@@ -4,7 +4,7 @@ Attaques sur le watermark TrustMark : effacement mesuré (bit accuracy, détecti
 
 ## Installation
 ```bash
-cd part1-removal
+cd removal
 python3 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip

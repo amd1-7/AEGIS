@@ -1,0 +1,11 @@
+numpy
+pillow
+matplotlib
+scipy
+scikit-image
+pandas
+tqdm
+torch
+torchvision
+lpips
+trustmark
